@@ -6,202 +6,6 @@
   },
   "events": [
     {
-      "startTime": 1796853600,
-      "duration": 180,
-      "name": "The Late Show",
-      "description": "",
-      "synopsis": "",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1796853600,
-        "endTime": 1796864400,
-        "duration": 180,
-        "name": "The Late Show",
-        "description": "",
-        "synopsis": "",
-        "image": null,
-        "_source": {
-          "channel": "BBCRadioCornwall.uk",
-          "start": "20261209220000 +0000",
-          "stop": "20261210010000 +0000",
-          "title": "The Late Show",
-          "desc": "",
-          "icon": null,
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1796864400,
-      "duration": 300,
-      "name": "As Radio 5 Live",
-      "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
-      "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1796864400,
-        "endTime": 1796882400,
-        "duration": 300,
-        "name": "As Radio 5 Live",
-        "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
-        "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
-        "image": null,
-        "_source": {
-          "channel": "BBCRadioCornwall.uk",
-          "start": "20261210010000 +0000",
-          "stop": "20261210060000 +0000",
-          "title": "As Radio 5 Live",
-          "desc": "A simulcast with the BBC's news and sport network Radio 5 Live",
-          "icon": null,
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1796882400,
-      "duration": 240,
-      "name": "James Churchfield",
-      "description": "",
-      "synopsis": "",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1796882400,
-        "endTime": 1796896800,
-        "duration": 240,
-        "name": "James Churchfield",
-        "description": "",
-        "synopsis": "",
-        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
-        "_source": {
-          "channel": "BBCRadioCornwall.uk",
-          "start": "20261210060000 +0000",
-          "stop": "20261210100000 +0000",
-          "title": "James Churchfield",
-          "desc": "",
-          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1796896800,
-      "duration": 240,
-      "name": "Julie Skentelbery",
-      "description": "",
-      "synopsis": "",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1796896800,
-        "endTime": 1796911200,
-        "duration": 240,
-        "name": "Julie Skentelbery",
-        "description": "",
-        "synopsis": "",
-        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
-        "_source": {
-          "channel": "BBCRadioCornwall.uk",
-          "start": "20261210100000 +0000",
-          "stop": "20261210140000 +0000",
-          "title": "Julie Skentelbery",
-          "desc": "",
-          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1796911200,
-      "duration": 240,
-      "name": "David White",
-      "description": "",
-      "synopsis": "",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1796911200,
-        "endTime": 1796925600,
-        "duration": 240,
-        "name": "David White",
-        "description": "",
-        "synopsis": "",
-        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
-        "_source": {
-          "channel": "BBCRadioCornwall.uk",
-          "start": "20261210140000 +0000",
-          "stop": "20261210180000 +0000",
-          "title": "David White",
-          "desc": "",
-          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1796925600,
-      "duration": 120,
-      "name": "Upload",
-      "description": "",
-      "synopsis": "",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1796925600,
-        "endTime": 1796932800,
-        "duration": 120,
-        "name": "Upload",
-        "description": "",
-        "synopsis": "",
-        "image": null,
-        "_source": {
-          "channel": "BBCRadioCornwall.uk",
-          "start": "20261210180000 +0000",
-          "stop": "20261210200000 +0000",
-          "title": "Upload",
-          "desc": "",
-          "icon": null,
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1796932800,
-      "duration": 120,
-      "name": "BBC Introducing",
-      "description": "Unsigned, undiscovered and under the radar music",
-      "synopsis": "Unsigned, undiscovered and under the radar music",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1796932800,
-        "endTime": 1796940000,
-        "duration": 120,
-        "name": "BBC Introducing",
-        "description": "Unsigned, undiscovered and under the radar music",
-        "synopsis": "Unsigned, undiscovered and under the radar music",
-        "image": null,
-        "_source": {
-          "channel": "BBCRadioCornwall.uk",
-          "start": "20261210200000 +0000",
-          "stop": "20261210220000 +0000",
-          "title": "BBC Introducing",
-          "desc": "Unsigned, undiscovered and under the radar music",
-          "icon": null,
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
       "startTime": 1796940000,
       "duration": 180,
       "name": "The Late Show",
@@ -467,14 +271,14 @@
         "name": "Neil Caddy",
         "description": "",
         "synopsis": "",
-        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0j4pfg8.jpg",
+        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hlr473.jpg",
         "_source": {
           "channel": "BBCRadioCornwall.uk",
           "start": "20261212060000 +0000",
           "stop": "20261212100000 +0000",
           "title": "Neil Caddy",
           "desc": "",
-          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0j4pfg8.jpg",
+          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hlr473.jpg",
           "episode_xmltv_ns": null,
           "episode_onscreen": null,
           "categories": []
@@ -1320,6 +1124,202 @@
           "categories": []
         }
       }
+    },
+    {
+      "startTime": 1797469200,
+      "duration": 300,
+      "name": "As Radio 5 Live",
+      "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
+      "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797469200,
+        "endTime": 1797487200,
+        "duration": 300,
+        "name": "As Radio 5 Live",
+        "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
+        "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
+        "image": null,
+        "_source": {
+          "channel": "BBCRadioCornwall.uk",
+          "start": "20261217010000 +0000",
+          "stop": "20261217060000 +0000",
+          "title": "As Radio 5 Live",
+          "desc": "A simulcast with the BBC's news and sport network Radio 5 Live",
+          "icon": null,
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797487200,
+      "duration": 240,
+      "name": "James Churchfield",
+      "description": "",
+      "synopsis": "",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797487200,
+        "endTime": 1797501600,
+        "duration": 240,
+        "name": "James Churchfield",
+        "description": "",
+        "synopsis": "",
+        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
+        "_source": {
+          "channel": "BBCRadioCornwall.uk",
+          "start": "20261217060000 +0000",
+          "stop": "20261217100000 +0000",
+          "title": "James Churchfield",
+          "desc": "",
+          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797501600,
+      "duration": 240,
+      "name": "Julie Skentelbery",
+      "description": "",
+      "synopsis": "",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797501600,
+        "endTime": 1797516000,
+        "duration": 240,
+        "name": "Julie Skentelbery",
+        "description": "",
+        "synopsis": "",
+        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
+        "_source": {
+          "channel": "BBCRadioCornwall.uk",
+          "start": "20261217100000 +0000",
+          "stop": "20261217140000 +0000",
+          "title": "Julie Skentelbery",
+          "desc": "",
+          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797516000,
+      "duration": 240,
+      "name": "David White",
+      "description": "",
+      "synopsis": "",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797516000,
+        "endTime": 1797530400,
+        "duration": 240,
+        "name": "David White",
+        "description": "",
+        "synopsis": "",
+        "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
+        "_source": {
+          "channel": "BBCRadioCornwall.uk",
+          "start": "20261217140000 +0000",
+          "stop": "20261217180000 +0000",
+          "title": "David White",
+          "desc": "",
+          "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797530400,
+      "duration": 120,
+      "name": "Upload",
+      "description": "",
+      "synopsis": "",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797530400,
+        "endTime": 1797537600,
+        "duration": 120,
+        "name": "Upload",
+        "description": "",
+        "synopsis": "",
+        "image": null,
+        "_source": {
+          "channel": "BBCRadioCornwall.uk",
+          "start": "20261217180000 +0000",
+          "stop": "20261217200000 +0000",
+          "title": "Upload",
+          "desc": "",
+          "icon": null,
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797537600,
+      "duration": 120,
+      "name": "BBC Introducing",
+      "description": "Unsigned, undiscovered and under the radar music",
+      "synopsis": "Unsigned, undiscovered and under the radar music",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797537600,
+        "endTime": 1797544800,
+        "duration": 120,
+        "name": "BBC Introducing",
+        "description": "Unsigned, undiscovered and under the radar music",
+        "synopsis": "Unsigned, undiscovered and under the radar music",
+        "image": null,
+        "_source": {
+          "channel": "BBCRadioCornwall.uk",
+          "start": "20261217200000 +0000",
+          "stop": "20261217220000 +0000",
+          "title": "BBC Introducing",
+          "desc": "Unsigned, undiscovered and under the radar music",
+          "icon": null,
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797544800,
+      "duration": 180,
+      "name": "The Late Show",
+      "description": "",
+      "synopsis": "",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797544800,
+        "endTime": 1797555600,
+        "duration": 180,
+        "name": "The Late Show",
+        "description": "",
+        "synopsis": "",
+        "image": null,
+        "_source": {
+          "channel": "BBCRadioCornwall.uk",
+          "start": "20261217220000 +0000",
+          "stop": "20261218010000 +0000",
+          "title": "The Late Show",
+          "desc": "",
+          "icon": null,
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
     }
   ],
   "compat": {
@@ -1331,202 +1331,6 @@
           "logo": "img/channels/placeholder.svg"
         },
         "event": [
-          {
-            "startTime": 1796853600,
-            "duration": 180,
-            "name": "The Late Show",
-            "description": "",
-            "synopsis": "",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1796853600,
-              "endTime": 1796864400,
-              "duration": 180,
-              "name": "The Late Show",
-              "description": "",
-              "synopsis": "",
-              "image": null,
-              "_source": {
-                "channel": "BBCRadioCornwall.uk",
-                "start": "20261209220000 +0000",
-                "stop": "20261210010000 +0000",
-                "title": "The Late Show",
-                "desc": "",
-                "icon": null,
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1796864400,
-            "duration": 300,
-            "name": "As Radio 5 Live",
-            "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
-            "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1796864400,
-              "endTime": 1796882400,
-              "duration": 300,
-              "name": "As Radio 5 Live",
-              "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
-              "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
-              "image": null,
-              "_source": {
-                "channel": "BBCRadioCornwall.uk",
-                "start": "20261210010000 +0000",
-                "stop": "20261210060000 +0000",
-                "title": "As Radio 5 Live",
-                "desc": "A simulcast with the BBC's news and sport network Radio 5 Live",
-                "icon": null,
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1796882400,
-            "duration": 240,
-            "name": "James Churchfield",
-            "description": "",
-            "synopsis": "",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1796882400,
-              "endTime": 1796896800,
-              "duration": 240,
-              "name": "James Churchfield",
-              "description": "",
-              "synopsis": "",
-              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
-              "_source": {
-                "channel": "BBCRadioCornwall.uk",
-                "start": "20261210060000 +0000",
-                "stop": "20261210100000 +0000",
-                "title": "James Churchfield",
-                "desc": "",
-                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1796896800,
-            "duration": 240,
-            "name": "Julie Skentelbery",
-            "description": "",
-            "synopsis": "",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1796896800,
-              "endTime": 1796911200,
-              "duration": 240,
-              "name": "Julie Skentelbery",
-              "description": "",
-              "synopsis": "",
-              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
-              "_source": {
-                "channel": "BBCRadioCornwall.uk",
-                "start": "20261210100000 +0000",
-                "stop": "20261210140000 +0000",
-                "title": "Julie Skentelbery",
-                "desc": "",
-                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1796911200,
-            "duration": 240,
-            "name": "David White",
-            "description": "",
-            "synopsis": "",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1796911200,
-              "endTime": 1796925600,
-              "duration": 240,
-              "name": "David White",
-              "description": "",
-              "synopsis": "",
-              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
-              "_source": {
-                "channel": "BBCRadioCornwall.uk",
-                "start": "20261210140000 +0000",
-                "stop": "20261210180000 +0000",
-                "title": "David White",
-                "desc": "",
-                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1796925600,
-            "duration": 120,
-            "name": "Upload",
-            "description": "",
-            "synopsis": "",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1796925600,
-              "endTime": 1796932800,
-              "duration": 120,
-              "name": "Upload",
-              "description": "",
-              "synopsis": "",
-              "image": null,
-              "_source": {
-                "channel": "BBCRadioCornwall.uk",
-                "start": "20261210180000 +0000",
-                "stop": "20261210200000 +0000",
-                "title": "Upload",
-                "desc": "",
-                "icon": null,
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1796932800,
-            "duration": 120,
-            "name": "BBC Introducing",
-            "description": "Unsigned, undiscovered and under the radar music",
-            "synopsis": "Unsigned, undiscovered and under the radar music",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1796932800,
-              "endTime": 1796940000,
-              "duration": 120,
-              "name": "BBC Introducing",
-              "description": "Unsigned, undiscovered and under the radar music",
-              "synopsis": "Unsigned, undiscovered and under the radar music",
-              "image": null,
-              "_source": {
-                "channel": "BBCRadioCornwall.uk",
-                "start": "20261210200000 +0000",
-                "stop": "20261210220000 +0000",
-                "title": "BBC Introducing",
-                "desc": "Unsigned, undiscovered and under the radar music",
-                "icon": null,
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
           {
             "startTime": 1796940000,
             "duration": 180,
@@ -1793,14 +1597,14 @@
               "name": "Neil Caddy",
               "description": "",
               "synopsis": "",
-              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0j4pfg8.jpg",
+              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hlr473.jpg",
               "_source": {
                 "channel": "BBCRadioCornwall.uk",
                 "start": "20261212060000 +0000",
                 "stop": "20261212100000 +0000",
                 "title": "Neil Caddy",
                 "desc": "",
-                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0j4pfg8.jpg",
+                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0hlr473.jpg",
                 "episode_xmltv_ns": null,
                 "episode_onscreen": null,
                 "categories": []
@@ -2638,6 +2442,202 @@
                 "channel": "BBCRadioCornwall.uk",
                 "start": "20261216220000 +0000",
                 "stop": "20261217010000 +0000",
+                "title": "The Late Show",
+                "desc": "",
+                "icon": null,
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797469200,
+            "duration": 300,
+            "name": "As Radio 5 Live",
+            "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
+            "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797469200,
+              "endTime": 1797487200,
+              "duration": 300,
+              "name": "As Radio 5 Live",
+              "description": "A simulcast with the BBC's news and sport network Radio 5 Live",
+              "synopsis": "A simulcast with the BBC's news and sport network Radio 5 Live",
+              "image": null,
+              "_source": {
+                "channel": "BBCRadioCornwall.uk",
+                "start": "20261217010000 +0000",
+                "stop": "20261217060000 +0000",
+                "title": "As Radio 5 Live",
+                "desc": "A simulcast with the BBC's news and sport network Radio 5 Live",
+                "icon": null,
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797487200,
+            "duration": 240,
+            "name": "James Churchfield",
+            "description": "",
+            "synopsis": "",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797487200,
+              "endTime": 1797501600,
+              "duration": 240,
+              "name": "James Churchfield",
+              "description": "",
+              "synopsis": "",
+              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
+              "_source": {
+                "channel": "BBCRadioCornwall.uk",
+                "start": "20261217060000 +0000",
+                "stop": "20261217100000 +0000",
+                "title": "James Churchfield",
+                "desc": "",
+                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv82.jpg",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797501600,
+            "duration": 240,
+            "name": "Julie Skentelbery",
+            "description": "",
+            "synopsis": "",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797501600,
+              "endTime": 1797516000,
+              "duration": 240,
+              "name": "Julie Skentelbery",
+              "description": "",
+              "synopsis": "",
+              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
+              "_source": {
+                "channel": "BBCRadioCornwall.uk",
+                "start": "20261217100000 +0000",
+                "stop": "20261217140000 +0000",
+                "title": "Julie Skentelbery",
+                "desc": "",
+                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0ddsv9y.jpg",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797516000,
+            "duration": 240,
+            "name": "David White",
+            "description": "",
+            "synopsis": "",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797516000,
+              "endTime": 1797530400,
+              "duration": 240,
+              "name": "David White",
+              "description": "",
+              "synopsis": "",
+              "image": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
+              "_source": {
+                "channel": "BBCRadioCornwall.uk",
+                "start": "20261217140000 +0000",
+                "stop": "20261217180000 +0000",
+                "title": "David White",
+                "desc": "",
+                "icon": "https://images.production.immediate.co.uk/remote/ichef.bbci.co.uk/images/ic/1920x1080/p0gfgrv0.jpg",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797530400,
+            "duration": 120,
+            "name": "Upload",
+            "description": "",
+            "synopsis": "",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797530400,
+              "endTime": 1797537600,
+              "duration": 120,
+              "name": "Upload",
+              "description": "",
+              "synopsis": "",
+              "image": null,
+              "_source": {
+                "channel": "BBCRadioCornwall.uk",
+                "start": "20261217180000 +0000",
+                "stop": "20261217200000 +0000",
+                "title": "Upload",
+                "desc": "",
+                "icon": null,
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797537600,
+            "duration": 120,
+            "name": "BBC Introducing",
+            "description": "Unsigned, undiscovered and under the radar music",
+            "synopsis": "Unsigned, undiscovered and under the radar music",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797537600,
+              "endTime": 1797544800,
+              "duration": 120,
+              "name": "BBC Introducing",
+              "description": "Unsigned, undiscovered and under the radar music",
+              "synopsis": "Unsigned, undiscovered and under the radar music",
+              "image": null,
+              "_source": {
+                "channel": "BBCRadioCornwall.uk",
+                "start": "20261217200000 +0000",
+                "stop": "20261217220000 +0000",
+                "title": "BBC Introducing",
+                "desc": "Unsigned, undiscovered and under the radar music",
+                "icon": null,
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797544800,
+            "duration": 180,
+            "name": "The Late Show",
+            "description": "",
+            "synopsis": "",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797544800,
+              "endTime": 1797555600,
+              "duration": 180,
+              "name": "The Late Show",
+              "description": "",
+              "synopsis": "",
+              "image": null,
+              "_source": {
+                "channel": "BBCRadioCornwall.uk",
+                "start": "20261217220000 +0000",
+                "stop": "20261218010000 +0000",
                 "title": "The Late Show",
                 "desc": "",
                 "icon": null,
