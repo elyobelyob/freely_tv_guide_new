@@ -6,566 +6,6 @@
   },
   "events": [
     {
-      "startTime": 1797024600,
-      "duration": 90,
-      "name": "Latest News and Weather",
-      "description": "The latest national and international headlines followed by weather.",
-      "synopsis": "The latest national and international headlines followed by weather.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797024600,
-        "endTime": 1797030000,
-        "duration": 90,
-        "name": "Latest News and Weather",
-        "description": "The latest national and international headlines followed by weather.",
-        "synopsis": "The latest national and international headlines followed by weather.",
-        "image": "https://images.metadata.sky.com/pd-image/5a935aaa-7418-4c67-9db2-d29ce5aa0435/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261211213000 +0000",
-          "stop": "20261211230000 +0000",
-          "title": "Latest News and Weather",
-          "desc": "The latest national and international headlines followed by weather.",
-          "icon": "https://images.metadata.sky.com/pd-image/5a935aaa-7418-4c67-9db2-d29ce5aa0435/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797030000,
-      "duration": 25,
-      "name": "Nuacht RTÉ",
-      "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-      "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797030000,
-        "endTime": 1797031500,
-        "duration": 25,
-        "name": "Nuacht RTÉ",
-        "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-        "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-        "image": "https://images.metadata.sky.com/pd-image/b4123a91-2b9c-47d1-bfb9-eb70b5d9d0fe/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261211230000 +0000",
-          "stop": "20261211232500 +0000",
-          "title": "Nuacht RTÉ",
-          "desc": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-          "icon": "https://images.metadata.sky.com/pd-image/b4123a91-2b9c-47d1-bfb9-eb70b5d9d0fe/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797031500,
-      "duration": 395,
-      "name": "EuroNews",
-      "description": "The latest international news headlines.",
-      "synopsis": "The latest international news headlines.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797031500,
-        "endTime": 1797055200,
-        "duration": 395,
-        "name": "EuroNews",
-        "description": "The latest international news headlines.",
-        "synopsis": "The latest international news headlines.",
-        "image": "https://images.metadata.sky.com/pd-image/a5583df9-6da3-454d-be22-7a490f71a2cf/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261211232500 +0000",
-          "stop": "20261212060000 +0000",
-          "title": "EuroNews",
-          "desc": "The latest international news headlines.",
-          "icon": "https://images.metadata.sky.com/pd-image/a5583df9-6da3-454d-be22-7a490f71a2cf/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797055200,
-      "duration": 60,
-      "name": "EuroNews",
-      "description": "European and international headlines live via satellite.",
-      "synopsis": "European and international headlines live via satellite.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797055200,
-        "endTime": 1797058800,
-        "duration": 60,
-        "name": "EuroNews",
-        "description": "European and international headlines live via satellite.",
-        "synopsis": "European and international headlines live via satellite.",
-        "image": "https://images.metadata.sky.com/pd-image/aa5910c7-61d2-49f7-83f1-43a549beb59f/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212060000 +0000",
-          "stop": "20261212070000 +0000",
-          "title": "EuroNews",
-          "desc": "European and international headlines live via satellite.",
-          "icon": "https://images.metadata.sky.com/pd-image/aa5910c7-61d2-49f7-83f1-43a549beb59f/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797058800,
-      "duration": 60,
-      "name": "EuroNews",
-      "description": "European and international headlines live via satellite.",
-      "synopsis": "European and international headlines live via satellite.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797058800,
-        "endTime": 1797062400,
-        "duration": 60,
-        "name": "EuroNews",
-        "description": "European and international headlines live via satellite.",
-        "synopsis": "European and international headlines live via satellite.",
-        "image": "https://images.metadata.sky.com/pd-image/d0074f8b-72df-4fcc-91c8-5e6c5d092eae/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212070000 +0000",
-          "stop": "20261212080000 +0000",
-          "title": "EuroNews",
-          "desc": "European and international headlines live via satellite.",
-          "icon": "https://images.metadata.sky.com/pd-image/d0074f8b-72df-4fcc-91c8-5e6c5d092eae/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797062400,
-      "duration": 120,
-      "name": "Current Affairs Round Up",
-      "description": "Current Affairs Round Up.",
-      "synopsis": "Current Affairs Round Up.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797062400,
-        "endTime": 1797069600,
-        "duration": 120,
-        "name": "Current Affairs Round Up",
-        "description": "Current Affairs Round Up.",
-        "synopsis": "Current Affairs Round Up.",
-        "image": "https://images.metadata.sky.com/pd-image/bdfc599f-3f0d-4bc0-8dd7-68f7def18329/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212080000 +0000",
-          "stop": "20261212100000 +0000",
-          "title": "Current Affairs Round Up",
-          "desc": "Current Affairs Round Up.",
-          "icon": "https://images.metadata.sky.com/pd-image/bdfc599f-3f0d-4bc0-8dd7-68f7def18329/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797069600,
-      "duration": 60,
-      "name": "Current Affairs Round Up",
-      "description": "Current Affairs Round Up.",
-      "synopsis": "Current Affairs Round Up.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797069600,
-        "endTime": 1797073200,
-        "duration": 60,
-        "name": "Current Affairs Round Up",
-        "description": "Current Affairs Round Up.",
-        "synopsis": "Current Affairs Round Up.",
-        "image": "https://images.metadata.sky.com/pd-image/6793f14f-1723-477e-8f73-f7009f835550/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212100000 +0000",
-          "stop": "20261212110000 +0000",
-          "title": "Current Affairs Round Up",
-          "desc": "Current Affairs Round Up.",
-          "icon": "https://images.metadata.sky.com/pd-image/6793f14f-1723-477e-8f73-f7009f835550/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797073200,
-      "duration": 60,
-      "name": "Current Affairs Round Up",
-      "description": "Current Affairs Round Up.",
-      "synopsis": "Current Affairs Round Up.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797073200,
-        "endTime": 1797076800,
-        "duration": 60,
-        "name": "Current Affairs Round Up",
-        "description": "Current Affairs Round Up.",
-        "synopsis": "Current Affairs Round Up.",
-        "image": "https://images.metadata.sky.com/pd-image/3b6fa2e9-9e76-469c-84c5-99d0c8471e7a/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212110000 +0000",
-          "stop": "20261212120000 +0000",
-          "title": "Current Affairs Round Up",
-          "desc": "Current Affairs Round Up.",
-          "icon": "https://images.metadata.sky.com/pd-image/3b6fa2e9-9e76-469c-84c5-99d0c8471e7a/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797076800,
-      "duration": 65,
-      "name": "Current Affairs Round Up",
-      "description": "Current Affairs Round Up.",
-      "synopsis": "Current Affairs Round Up.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797076800,
-        "endTime": 1797080700,
-        "duration": 65,
-        "name": "Current Affairs Round Up",
-        "description": "Current Affairs Round Up.",
-        "synopsis": "Current Affairs Round Up.",
-        "image": "https://images.metadata.sky.com/pd-image/b84ad7d4-7823-465a-8d6c-c54ac7d2da44/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212120000 +0000",
-          "stop": "20261212130500 +0000",
-          "title": "Current Affairs Round Up",
-          "desc": "Current Affairs Round Up.",
-          "icon": "https://images.metadata.sky.com/pd-image/b84ad7d4-7823-465a-8d6c-c54ac7d2da44/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797080700,
-      "duration": 55,
-      "name": "Saturday with Cormac Ó hEadhra",
-      "description": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-      "synopsis": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797080700,
-        "endTime": 1797084000,
-        "duration": 55,
-        "name": "Saturday with Cormac Ó hEadhra",
-        "description": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-        "synopsis": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-        "image": "https://images.metadata.sky.com/pd-image/0997995d-7cbe-4c74-bef1-f07148da0809/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212130500 +0000",
-          "stop": "20261212140000 +0000",
-          "title": "Saturday with Cormac Ó hEadhra",
-          "desc": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-          "icon": "https://images.metadata.sky.com/pd-image/0997995d-7cbe-4c74-bef1-f07148da0809/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797084000,
-      "duration": 120,
-      "name": "Latest News and Weather",
-      "description": "The latest national and international headlines followed by weather.",
-      "synopsis": "The latest national and international headlines followed by weather.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797084000,
-        "endTime": 1797091200,
-        "duration": 120,
-        "name": "Latest News and Weather",
-        "description": "The latest national and international headlines followed by weather.",
-        "synopsis": "The latest national and international headlines followed by weather.",
-        "image": "https://images.metadata.sky.com/pd-image/b85e1c30-1313-49d1-9665-a2268490ad03/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212140000 +0000",
-          "stop": "20261212160000 +0000",
-          "title": "Latest News and Weather",
-          "desc": "The latest national and international headlines followed by weather.",
-          "icon": "https://images.metadata.sky.com/pd-image/b85e1c30-1313-49d1-9665-a2268490ad03/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797091200,
-      "duration": 105,
-      "name": "Latest News and Weather",
-      "description": "The latest national and international headlines followed by weather.",
-      "synopsis": "The latest national and international headlines followed by weather.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797091200,
-        "endTime": 1797097500,
-        "duration": 105,
-        "name": "Latest News and Weather",
-        "description": "The latest national and international headlines followed by weather.",
-        "synopsis": "The latest national and international headlines followed by weather.",
-        "image": "https://images.metadata.sky.com/pd-image/69de79a3-14f8-438c-95e5-d5439ba3e203/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212160000 +0000",
-          "stop": "20261212174500 +0000",
-          "title": "Latest News and Weather",
-          "desc": "The latest national and international headlines followed by weather.",
-          "icon": "https://images.metadata.sky.com/pd-image/69de79a3-14f8-438c-95e5-d5439ba3e203/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797097500,
-      "duration": 8,
-      "name": "Nuacht RTÉ",
-      "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
-      "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797097500,
-        "endTime": 1797097980,
-        "duration": 8,
-        "name": "Nuacht RTÉ",
-        "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
-        "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
-        "image": "https://images.metadata.sky.com/pd-image/e1f3d51d-029b-4ab1-946b-9d2e1a8eeb7f/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212174500 +0000",
-          "stop": "20261212175300 +0000",
-          "title": "Nuacht RTÉ",
-          "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
-          "icon": "https://images.metadata.sky.com/pd-image/e1f3d51d-029b-4ab1-946b-9d2e1a8eeb7f/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797097980,
-      "duration": 8,
-      "name": "RTÉ News with Signing",
-      "description": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-      "synopsis": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797097980,
-        "endTime": 1797098460,
-        "duration": 8,
-        "name": "RTÉ News with Signing",
-        "description": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-        "synopsis": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-        "image": "https://images.metadata.sky.com/pd-image/f0806ff6-9d48-4340-b944-748eb547fcc6/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212175300 +0000",
-          "stop": "20261212180100 +0000",
-          "title": "RTÉ News with Signing",
-          "desc": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-          "icon": "https://images.metadata.sky.com/pd-image/f0806ff6-9d48-4340-b944-748eb547fcc6/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797098460,
-      "duration": 29,
-      "name": "RTÉ News: Six One",
-      "description": "The latest national and international headlines.",
-      "synopsis": "The latest national and international headlines.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797098460,
-        "endTime": 1797100200,
-        "duration": 29,
-        "name": "RTÉ News: Six One",
-        "description": "The latest national and international headlines.",
-        "synopsis": "The latest national and international headlines.",
-        "image": "https://images.metadata.sky.com/pd-image/5b381c05-0ee7-43f9-8509-2212d0e577c2/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212180100 +0000",
-          "stop": "20261212183000 +0000",
-          "title": "RTÉ News: Six One",
-          "desc": "The latest national and international headlines.",
-          "icon": "https://images.metadata.sky.com/pd-image/5b381c05-0ee7-43f9-8509-2212d0e577c2/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797100200,
-      "duration": 90,
-      "name": "Latest News and Weather",
-      "description": "The latest national and international headlines followed by weather.",
-      "synopsis": "The latest national and international headlines followed by weather.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797100200,
-        "endTime": 1797105600,
-        "duration": 90,
-        "name": "Latest News and Weather",
-        "description": "The latest national and international headlines followed by weather.",
-        "synopsis": "The latest national and international headlines followed by weather.",
-        "image": "https://images.metadata.sky.com/pd-image/23a32995-4dd3-4417-b413-b6ac94509a66/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212183000 +0000",
-          "stop": "20261212200000 +0000",
-          "title": "Latest News and Weather",
-          "desc": "The latest national and international headlines followed by weather.",
-          "icon": "https://images.metadata.sky.com/pd-image/23a32995-4dd3-4417-b413-b6ac94509a66/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797105600,
-      "duration": 30,
-      "name": "Latest News and Weather",
-      "description": "The latest national and international headlines followed by weather.",
-      "synopsis": "The latest national and international headlines followed by weather.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797105600,
-        "endTime": 1797107400,
-        "duration": 30,
-        "name": "Latest News and Weather",
-        "description": "The latest national and international headlines followed by weather.",
-        "synopsis": "The latest national and international headlines followed by weather.",
-        "image": "https://images.metadata.sky.com/pd-image/19e8747d-7996-43e2-b0eb-5da7ae3c5d0d/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212200000 +0000",
-          "stop": "20261212203000 +0000",
-          "title": "Latest News and Weather",
-          "desc": "The latest national and international headlines followed by weather.",
-          "icon": "https://images.metadata.sky.com/pd-image/19e8747d-7996-43e2-b0eb-5da7ae3c5d0d/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797107400,
-      "duration": 35,
-      "name": "Nuacht RTÉ",
-      "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-      "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797107400,
-        "endTime": 1797109500,
-        "duration": 35,
-        "name": "Nuacht RTÉ",
-        "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-        "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-        "image": "https://images.metadata.sky.com/pd-image/8869e5a8-b16e-4eca-9904-fffc8edb5552/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212203000 +0000",
-          "stop": "20261212210500 +0000",
-          "title": "Nuacht RTÉ",
-          "desc": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-          "icon": "https://images.metadata.sky.com/pd-image/8869e5a8-b16e-4eca-9904-fffc8edb5552/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797109500,
-      "duration": 30,
-      "name": "RTÉ News: Nine O'Clock",
-      "description": "The latest national and international headlines.",
-      "synopsis": "The latest national and international headlines.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797109500,
-        "endTime": 1797111300,
-        "duration": 30,
-        "name": "RTÉ News: Nine O'Clock",
-        "description": "The latest national and international headlines.",
-        "synopsis": "The latest national and international headlines.",
-        "image": "https://images.metadata.sky.com/pd-image/fe6bd18c-c2a4-45d8-8e3c-1caab55f5401/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212210500 +0000",
-          "stop": "20261212213500 +0000",
-          "title": "RTÉ News: Nine O'Clock",
-          "desc": "The latest national and international headlines.",
-          "icon": "https://images.metadata.sky.com/pd-image/fe6bd18c-c2a4-45d8-8e3c-1caab55f5401/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
-      "startTime": 1797111300,
-      "duration": 25,
-      "name": "Latest News and Weather",
-      "description": "The latest national and international headlines followed by weather.",
-      "synopsis": "The latest national and international headlines followed by weather.",
-      "image": "img/programmes/placeholder.svg",
-      "_raw": {
-        "startTime": 1797111300,
-        "endTime": 1797112800,
-        "duration": 25,
-        "name": "Latest News and Weather",
-        "description": "The latest national and international headlines followed by weather.",
-        "synopsis": "The latest national and international headlines followed by weather.",
-        "image": "https://images.metadata.sky.com/pd-image/f2702983-dbfe-434c-9b6f-2023d28bbe95/cover",
-        "_source": {
-          "channel": "RTENews.ie",
-          "start": "20261212213500 +0000",
-          "stop": "20261212220000 +0000",
-          "title": "Latest News and Weather",
-          "desc": "The latest national and international headlines followed by weather.",
-          "icon": "https://images.metadata.sky.com/pd-image/f2702983-dbfe-434c-9b6f-2023d28bbe95/cover",
-          "episode_xmltv_ns": null,
-          "episode_onscreen": null,
-          "categories": []
-        }
-      }
-    },
-    {
       "startTime": 1797112800,
       "duration": 60,
       "name": "Saturday with Cormac Ó hEadhra",
@@ -4408,6 +3848,622 @@
           "categories": []
         }
       }
+    },
+    {
+      "startTime": 1797660000,
+      "duration": 60,
+      "name": "EuroNews",
+      "description": "European and international headlines live via satellite.",
+      "synopsis": "European and international headlines live via satellite.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797660000,
+        "endTime": 1797663600,
+        "duration": 60,
+        "name": "EuroNews",
+        "description": "European and international headlines live via satellite.",
+        "synopsis": "European and international headlines live via satellite.",
+        "image": "https://images.metadata.sky.com/pd-image/11a9d5a3-21f2-4d52-98ee-d4626ee4fd06/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219060000 +0000",
+          "stop": "20261219070000 +0000",
+          "title": "EuroNews",
+          "desc": "European and international headlines live via satellite.",
+          "icon": "https://images.metadata.sky.com/pd-image/11a9d5a3-21f2-4d52-98ee-d4626ee4fd06/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797663600,
+      "duration": 60,
+      "name": "EuroNews",
+      "description": "European and international headlines live via satellite.",
+      "synopsis": "European and international headlines live via satellite.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797663600,
+        "endTime": 1797667200,
+        "duration": 60,
+        "name": "EuroNews",
+        "description": "European and international headlines live via satellite.",
+        "synopsis": "European and international headlines live via satellite.",
+        "image": "https://images.metadata.sky.com/pd-image/aed0a74b-ff49-44a7-ad61-44d2d2d1b28f/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219070000 +0000",
+          "stop": "20261219080000 +0000",
+          "title": "EuroNews",
+          "desc": "European and international headlines live via satellite.",
+          "icon": "https://images.metadata.sky.com/pd-image/aed0a74b-ff49-44a7-ad61-44d2d2d1b28f/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797667200,
+      "duration": 60,
+      "name": "Current Affairs Round Up",
+      "description": "News and Current Affairs highlights from the past week.",
+      "synopsis": "News and Current Affairs highlights from the past week.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797667200,
+        "endTime": 1797670800,
+        "duration": 60,
+        "name": "Current Affairs Round Up",
+        "description": "News and Current Affairs highlights from the past week.",
+        "synopsis": "News and Current Affairs highlights from the past week.",
+        "image": "https://images.metadata.sky.com/pd-image/6be2064a-7263-47f1-b1ff-b8fba6b7cf9b/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219080000 +0000",
+          "stop": "20261219090000 +0000",
+          "title": "Current Affairs Round Up",
+          "desc": "News and Current Affairs highlights from the past week.",
+          "icon": "https://images.metadata.sky.com/pd-image/6be2064a-7263-47f1-b1ff-b8fba6b7cf9b/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797670800,
+      "duration": 60,
+      "name": "Current Affairs Round Up",
+      "description": "News and Current Affairs highlights from the past week.",
+      "synopsis": "News and Current Affairs highlights from the past week.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797670800,
+        "endTime": 1797674400,
+        "duration": 60,
+        "name": "Current Affairs Round Up",
+        "description": "News and Current Affairs highlights from the past week.",
+        "synopsis": "News and Current Affairs highlights from the past week.",
+        "image": "https://images.metadata.sky.com/pd-image/e8b98f24-d979-4a30-8769-4b06ec5f6e99/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219090000 +0000",
+          "stop": "20261219100000 +0000",
+          "title": "Current Affairs Round Up",
+          "desc": "News and Current Affairs highlights from the past week.",
+          "icon": "https://images.metadata.sky.com/pd-image/e8b98f24-d979-4a30-8769-4b06ec5f6e99/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797674400,
+      "duration": 60,
+      "name": "Current Affairs Round Up",
+      "description": "News and Current Affairs highlights from the past week.",
+      "synopsis": "News and Current Affairs highlights from the past week.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797674400,
+        "endTime": 1797678000,
+        "duration": 60,
+        "name": "Current Affairs Round Up",
+        "description": "News and Current Affairs highlights from the past week.",
+        "synopsis": "News and Current Affairs highlights from the past week.",
+        "image": "https://images.metadata.sky.com/pd-image/eb6ef541-dd2d-406a-ba87-626d26ebf00d/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219100000 +0000",
+          "stop": "20261219110000 +0000",
+          "title": "Current Affairs Round Up",
+          "desc": "News and Current Affairs highlights from the past week.",
+          "icon": "https://images.metadata.sky.com/pd-image/eb6ef541-dd2d-406a-ba87-626d26ebf00d/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797678000,
+      "duration": 60,
+      "name": "Current Affairs Round Up",
+      "description": "News and Current Affairs highlights from the past week.",
+      "synopsis": "News and Current Affairs highlights from the past week.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797678000,
+        "endTime": 1797681600,
+        "duration": 60,
+        "name": "Current Affairs Round Up",
+        "description": "News and Current Affairs highlights from the past week.",
+        "synopsis": "News and Current Affairs highlights from the past week.",
+        "image": "https://images.metadata.sky.com/pd-image/40658228-9427-41bc-989f-003fd5b64ad8/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219110000 +0000",
+          "stop": "20261219120000 +0000",
+          "title": "Current Affairs Round Up",
+          "desc": "News and Current Affairs highlights from the past week.",
+          "icon": "https://images.metadata.sky.com/pd-image/40658228-9427-41bc-989f-003fd5b64ad8/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797681600,
+      "duration": 65,
+      "name": "Current Affairs Round Up",
+      "description": "News and Current Affairs highlights from the past week.",
+      "synopsis": "News and Current Affairs highlights from the past week.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797681600,
+        "endTime": 1797685500,
+        "duration": 65,
+        "name": "Current Affairs Round Up",
+        "description": "News and Current Affairs highlights from the past week.",
+        "synopsis": "News and Current Affairs highlights from the past week.",
+        "image": "https://images.metadata.sky.com/pd-image/d894d46a-5bde-4ddc-92dc-144887942b35/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219120000 +0000",
+          "stop": "20261219130500 +0000",
+          "title": "Current Affairs Round Up",
+          "desc": "News and Current Affairs highlights from the past week.",
+          "icon": "https://images.metadata.sky.com/pd-image/d894d46a-5bde-4ddc-92dc-144887942b35/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797685500,
+      "duration": 55,
+      "name": "Saturday with Cormac Ó hEadhra",
+      "description": "Cormac and guests discuss the issues of the week.",
+      "synopsis": "Cormac and guests discuss the issues of the week.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797685500,
+        "endTime": 1797688800,
+        "duration": 55,
+        "name": "Saturday with Cormac Ó hEadhra",
+        "description": "Cormac and guests discuss the issues of the week.",
+        "synopsis": "Cormac and guests discuss the issues of the week.",
+        "image": "https://images.metadata.sky.com/pd-image/51b3825f-a693-4da4-9c12-bc284bfbe4a0/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219130500 +0000",
+          "stop": "20261219140000 +0000",
+          "title": "Saturday with Cormac Ó hEadhra",
+          "desc": "Cormac and guests discuss the issues of the week.",
+          "icon": "https://images.metadata.sky.com/pd-image/51b3825f-a693-4da4-9c12-bc284bfbe4a0/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797688800,
+      "duration": 60,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797688800,
+        "endTime": 1797692400,
+        "duration": 60,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/8bfd571f-2644-43a7-a187-bf65df0408cf/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219140000 +0000",
+          "stop": "20261219150000 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/8bfd571f-2644-43a7-a187-bf65df0408cf/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797692400,
+      "duration": 60,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797692400,
+        "endTime": 1797696000,
+        "duration": 60,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/682431d3-2655-45b7-a40f-6862d88627d3/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219150000 +0000",
+          "stop": "20261219160000 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/682431d3-2655-45b7-a40f-6862d88627d3/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797696000,
+      "duration": 60,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797696000,
+        "endTime": 1797699600,
+        "duration": 60,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/240aa114-2683-4983-9901-0bc6457f2ef3/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219160000 +0000",
+          "stop": "20261219170000 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/240aa114-2683-4983-9901-0bc6457f2ef3/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797699600,
+      "duration": 45,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797699600,
+        "endTime": 1797702300,
+        "duration": 45,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/5bdba559-37eb-47cd-a8bc-fc7f87bdd0eb/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219170000 +0000",
+          "stop": "20261219174500 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/5bdba559-37eb-47cd-a8bc-fc7f87bdd0eb/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797702300,
+      "duration": 16,
+      "name": "Nuacht RTÉ",
+      "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+      "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797702300,
+        "endTime": 1797703260,
+        "duration": 16,
+        "name": "Nuacht RTÉ",
+        "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+        "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+        "image": "https://images.metadata.sky.com/pd-image/faa915d0-9a29-4722-8183-b4c81c28dc75/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219174500 +0000",
+          "stop": "20261219180100 +0000",
+          "title": "Nuacht RTÉ",
+          "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
+          "icon": "https://images.metadata.sky.com/pd-image/faa915d0-9a29-4722-8183-b4c81c28dc75/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797703260,
+      "duration": 29,
+      "name": "RTÉ News: Six One",
+      "description": "National and international news from RTÉ.",
+      "synopsis": "National and international news from RTÉ.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797703260,
+        "endTime": 1797705000,
+        "duration": 29,
+        "name": "RTÉ News: Six One",
+        "description": "National and international news from RTÉ.",
+        "synopsis": "National and international news from RTÉ.",
+        "image": "https://images.metadata.sky.com/pd-image/8fc76f94-0431-4910-bea9-bf5f5ecd3ad2/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219180100 +0000",
+          "stop": "20261219183000 +0000",
+          "title": "RTÉ News: Six One",
+          "desc": "National and international news from RTÉ.",
+          "icon": "https://images.metadata.sky.com/pd-image/8fc76f94-0431-4910-bea9-bf5f5ecd3ad2/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797705000,
+      "duration": 30,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797705000,
+        "endTime": 1797706800,
+        "duration": 30,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/fd50b9a8-b8bc-4218-8c4e-487d618db25f/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219183000 +0000",
+          "stop": "20261219190000 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/fd50b9a8-b8bc-4218-8c4e-487d618db25f/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797706800,
+      "duration": 60,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797706800,
+        "endTime": 1797710400,
+        "duration": 60,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/2dc8b6e5-12f4-4d28-a9e1-4c0283dcf8e8/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219190000 +0000",
+          "stop": "20261219200000 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/2dc8b6e5-12f4-4d28-a9e1-4c0283dcf8e8/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797710400,
+      "duration": 30,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797710400,
+        "endTime": 1797712200,
+        "duration": 30,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/ae2ed25e-bd68-41b5-89f5-bc3507422bab/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219200000 +0000",
+          "stop": "20261219203000 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/ae2ed25e-bd68-41b5-89f5-bc3507422bab/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797712200,
+      "duration": 70,
+      "name": "Nuacht RTÉ",
+      "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+      "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797712200,
+        "endTime": 1797716400,
+        "duration": 70,
+        "name": "Nuacht RTÉ",
+        "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+        "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+        "image": "https://images.metadata.sky.com/pd-image/58f917b2-ce3b-4ff5-b6c2-9a531ae44c43/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219203000 +0000",
+          "stop": "20261219214000 +0000",
+          "title": "Nuacht RTÉ",
+          "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
+          "icon": "https://images.metadata.sky.com/pd-image/58f917b2-ce3b-4ff5-b6c2-9a531ae44c43/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797716400,
+      "duration": 20,
+      "name": "Latest News and Weather",
+      "description": "Latest News and Weather.",
+      "synopsis": "Latest News and Weather.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797716400,
+        "endTime": 1797717600,
+        "duration": 20,
+        "name": "Latest News and Weather",
+        "description": "Latest News and Weather.",
+        "synopsis": "Latest News and Weather.",
+        "image": "https://images.metadata.sky.com/pd-image/ae7920c2-2beb-4354-9bee-6806aa97d7c2/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219214000 +0000",
+          "stop": "20261219220000 +0000",
+          "title": "Latest News and Weather",
+          "desc": "Latest News and Weather.",
+          "icon": "https://images.metadata.sky.com/pd-image/ae7920c2-2beb-4354-9bee-6806aa97d7c2/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797717600,
+      "duration": 60,
+      "name": "Saturday with Cormac Ó hEadhra",
+      "description": "Cormac and guests discuss the issues of the week.",
+      "synopsis": "Cormac and guests discuss the issues of the week.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797717600,
+        "endTime": 1797721200,
+        "duration": 60,
+        "name": "Saturday with Cormac Ó hEadhra",
+        "description": "Cormac and guests discuss the issues of the week.",
+        "synopsis": "Cormac and guests discuss the issues of the week.",
+        "image": "https://images.metadata.sky.com/pd-image/2c671cca-510d-4071-9717-a87e74d06b94/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219220000 +0000",
+          "stop": "20261219230000 +0000",
+          "title": "Saturday with Cormac Ó hEadhra",
+          "desc": "Cormac and guests discuss the issues of the week.",
+          "icon": "https://images.metadata.sky.com/pd-image/2c671cca-510d-4071-9717-a87e74d06b94/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797721200,
+      "duration": 15,
+      "name": "Nuacht RTÉ",
+      "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+      "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797721200,
+        "endTime": 1797722100,
+        "duration": 15,
+        "name": "Nuacht RTÉ",
+        "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+        "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+        "image": "https://images.metadata.sky.com/pd-image/885aebb1-15b5-4024-9457-8cacfaa3b524/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219230000 +0000",
+          "stop": "20261219231500 +0000",
+          "title": "Nuacht RTÉ",
+          "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
+          "icon": "https://images.metadata.sky.com/pd-image/885aebb1-15b5-4024-9457-8cacfaa3b524/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
+    },
+    {
+      "startTime": 1797722100,
+      "duration": 405,
+      "name": "EuroNews",
+      "description": "The latest International and European news.",
+      "synopsis": "The latest International and European news.",
+      "image": "img/programmes/placeholder.svg",
+      "_raw": {
+        "startTime": 1797722100,
+        "endTime": 1797746400,
+        "duration": 405,
+        "name": "EuroNews",
+        "description": "The latest International and European news.",
+        "synopsis": "The latest International and European news.",
+        "image": "https://images.metadata.sky.com/pd-image/fa7c72fc-e9b0-4b4d-bc88-7ffec93263f5/cover",
+        "_source": {
+          "channel": "RTENews.ie",
+          "start": "20261219231500 +0000",
+          "stop": "20261220060000 +0000",
+          "title": "EuroNews",
+          "desc": "The latest International and European news.",
+          "icon": "https://images.metadata.sky.com/pd-image/fa7c72fc-e9b0-4b4d-bc88-7ffec93263f5/cover",
+          "episode_xmltv_ns": null,
+          "episode_onscreen": null,
+          "categories": []
+        }
+      }
     }
   ],
   "compat": {
@@ -4419,566 +4475,6 @@
           "logo": "img/channels/placeholder.svg"
         },
         "event": [
-          {
-            "startTime": 1797024600,
-            "duration": 90,
-            "name": "Latest News and Weather",
-            "description": "The latest national and international headlines followed by weather.",
-            "synopsis": "The latest national and international headlines followed by weather.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797024600,
-              "endTime": 1797030000,
-              "duration": 90,
-              "name": "Latest News and Weather",
-              "description": "The latest national and international headlines followed by weather.",
-              "synopsis": "The latest national and international headlines followed by weather.",
-              "image": "https://images.metadata.sky.com/pd-image/5a935aaa-7418-4c67-9db2-d29ce5aa0435/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261211213000 +0000",
-                "stop": "20261211230000 +0000",
-                "title": "Latest News and Weather",
-                "desc": "The latest national and international headlines followed by weather.",
-                "icon": "https://images.metadata.sky.com/pd-image/5a935aaa-7418-4c67-9db2-d29ce5aa0435/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797030000,
-            "duration": 25,
-            "name": "Nuacht RTÉ",
-            "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-            "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797030000,
-              "endTime": 1797031500,
-              "duration": 25,
-              "name": "Nuacht RTÉ",
-              "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-              "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-              "image": "https://images.metadata.sky.com/pd-image/b4123a91-2b9c-47d1-bfb9-eb70b5d9d0fe/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261211230000 +0000",
-                "stop": "20261211232500 +0000",
-                "title": "Nuacht RTÉ",
-                "desc": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-                "icon": "https://images.metadata.sky.com/pd-image/b4123a91-2b9c-47d1-bfb9-eb70b5d9d0fe/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797031500,
-            "duration": 395,
-            "name": "EuroNews",
-            "description": "The latest international news headlines.",
-            "synopsis": "The latest international news headlines.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797031500,
-              "endTime": 1797055200,
-              "duration": 395,
-              "name": "EuroNews",
-              "description": "The latest international news headlines.",
-              "synopsis": "The latest international news headlines.",
-              "image": "https://images.metadata.sky.com/pd-image/a5583df9-6da3-454d-be22-7a490f71a2cf/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261211232500 +0000",
-                "stop": "20261212060000 +0000",
-                "title": "EuroNews",
-                "desc": "The latest international news headlines.",
-                "icon": "https://images.metadata.sky.com/pd-image/a5583df9-6da3-454d-be22-7a490f71a2cf/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797055200,
-            "duration": 60,
-            "name": "EuroNews",
-            "description": "European and international headlines live via satellite.",
-            "synopsis": "European and international headlines live via satellite.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797055200,
-              "endTime": 1797058800,
-              "duration": 60,
-              "name": "EuroNews",
-              "description": "European and international headlines live via satellite.",
-              "synopsis": "European and international headlines live via satellite.",
-              "image": "https://images.metadata.sky.com/pd-image/aa5910c7-61d2-49f7-83f1-43a549beb59f/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212060000 +0000",
-                "stop": "20261212070000 +0000",
-                "title": "EuroNews",
-                "desc": "European and international headlines live via satellite.",
-                "icon": "https://images.metadata.sky.com/pd-image/aa5910c7-61d2-49f7-83f1-43a549beb59f/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797058800,
-            "duration": 60,
-            "name": "EuroNews",
-            "description": "European and international headlines live via satellite.",
-            "synopsis": "European and international headlines live via satellite.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797058800,
-              "endTime": 1797062400,
-              "duration": 60,
-              "name": "EuroNews",
-              "description": "European and international headlines live via satellite.",
-              "synopsis": "European and international headlines live via satellite.",
-              "image": "https://images.metadata.sky.com/pd-image/d0074f8b-72df-4fcc-91c8-5e6c5d092eae/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212070000 +0000",
-                "stop": "20261212080000 +0000",
-                "title": "EuroNews",
-                "desc": "European and international headlines live via satellite.",
-                "icon": "https://images.metadata.sky.com/pd-image/d0074f8b-72df-4fcc-91c8-5e6c5d092eae/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797062400,
-            "duration": 120,
-            "name": "Current Affairs Round Up",
-            "description": "Current Affairs Round Up.",
-            "synopsis": "Current Affairs Round Up.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797062400,
-              "endTime": 1797069600,
-              "duration": 120,
-              "name": "Current Affairs Round Up",
-              "description": "Current Affairs Round Up.",
-              "synopsis": "Current Affairs Round Up.",
-              "image": "https://images.metadata.sky.com/pd-image/bdfc599f-3f0d-4bc0-8dd7-68f7def18329/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212080000 +0000",
-                "stop": "20261212100000 +0000",
-                "title": "Current Affairs Round Up",
-                "desc": "Current Affairs Round Up.",
-                "icon": "https://images.metadata.sky.com/pd-image/bdfc599f-3f0d-4bc0-8dd7-68f7def18329/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797069600,
-            "duration": 60,
-            "name": "Current Affairs Round Up",
-            "description": "Current Affairs Round Up.",
-            "synopsis": "Current Affairs Round Up.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797069600,
-              "endTime": 1797073200,
-              "duration": 60,
-              "name": "Current Affairs Round Up",
-              "description": "Current Affairs Round Up.",
-              "synopsis": "Current Affairs Round Up.",
-              "image": "https://images.metadata.sky.com/pd-image/6793f14f-1723-477e-8f73-f7009f835550/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212100000 +0000",
-                "stop": "20261212110000 +0000",
-                "title": "Current Affairs Round Up",
-                "desc": "Current Affairs Round Up.",
-                "icon": "https://images.metadata.sky.com/pd-image/6793f14f-1723-477e-8f73-f7009f835550/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797073200,
-            "duration": 60,
-            "name": "Current Affairs Round Up",
-            "description": "Current Affairs Round Up.",
-            "synopsis": "Current Affairs Round Up.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797073200,
-              "endTime": 1797076800,
-              "duration": 60,
-              "name": "Current Affairs Round Up",
-              "description": "Current Affairs Round Up.",
-              "synopsis": "Current Affairs Round Up.",
-              "image": "https://images.metadata.sky.com/pd-image/3b6fa2e9-9e76-469c-84c5-99d0c8471e7a/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212110000 +0000",
-                "stop": "20261212120000 +0000",
-                "title": "Current Affairs Round Up",
-                "desc": "Current Affairs Round Up.",
-                "icon": "https://images.metadata.sky.com/pd-image/3b6fa2e9-9e76-469c-84c5-99d0c8471e7a/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797076800,
-            "duration": 65,
-            "name": "Current Affairs Round Up",
-            "description": "Current Affairs Round Up.",
-            "synopsis": "Current Affairs Round Up.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797076800,
-              "endTime": 1797080700,
-              "duration": 65,
-              "name": "Current Affairs Round Up",
-              "description": "Current Affairs Round Up.",
-              "synopsis": "Current Affairs Round Up.",
-              "image": "https://images.metadata.sky.com/pd-image/b84ad7d4-7823-465a-8d6c-c54ac7d2da44/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212120000 +0000",
-                "stop": "20261212130500 +0000",
-                "title": "Current Affairs Round Up",
-                "desc": "Current Affairs Round Up.",
-                "icon": "https://images.metadata.sky.com/pd-image/b84ad7d4-7823-465a-8d6c-c54ac7d2da44/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797080700,
-            "duration": 55,
-            "name": "Saturday with Cormac Ó hEadhra",
-            "description": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-            "synopsis": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797080700,
-              "endTime": 1797084000,
-              "duration": 55,
-              "name": "Saturday with Cormac Ó hEadhra",
-              "description": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-              "synopsis": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-              "image": "https://images.metadata.sky.com/pd-image/0997995d-7cbe-4c74-bef1-f07148da0809/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212130500 +0000",
-                "stop": "20261212140000 +0000",
-                "title": "Saturday with Cormac Ó hEadhra",
-                "desc": "Cormac Ó hEadhra unpacks the political week with lively debate and fresh perspectives from those shaping policy - both nationally and globally.",
-                "icon": "https://images.metadata.sky.com/pd-image/0997995d-7cbe-4c74-bef1-f07148da0809/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797084000,
-            "duration": 120,
-            "name": "Latest News and Weather",
-            "description": "The latest national and international headlines followed by weather.",
-            "synopsis": "The latest national and international headlines followed by weather.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797084000,
-              "endTime": 1797091200,
-              "duration": 120,
-              "name": "Latest News and Weather",
-              "description": "The latest national and international headlines followed by weather.",
-              "synopsis": "The latest national and international headlines followed by weather.",
-              "image": "https://images.metadata.sky.com/pd-image/b85e1c30-1313-49d1-9665-a2268490ad03/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212140000 +0000",
-                "stop": "20261212160000 +0000",
-                "title": "Latest News and Weather",
-                "desc": "The latest national and international headlines followed by weather.",
-                "icon": "https://images.metadata.sky.com/pd-image/b85e1c30-1313-49d1-9665-a2268490ad03/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797091200,
-            "duration": 105,
-            "name": "Latest News and Weather",
-            "description": "The latest national and international headlines followed by weather.",
-            "synopsis": "The latest national and international headlines followed by weather.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797091200,
-              "endTime": 1797097500,
-              "duration": 105,
-              "name": "Latest News and Weather",
-              "description": "The latest national and international headlines followed by weather.",
-              "synopsis": "The latest national and international headlines followed by weather.",
-              "image": "https://images.metadata.sky.com/pd-image/69de79a3-14f8-438c-95e5-d5439ba3e203/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212160000 +0000",
-                "stop": "20261212174500 +0000",
-                "title": "Latest News and Weather",
-                "desc": "The latest national and international headlines followed by weather.",
-                "icon": "https://images.metadata.sky.com/pd-image/69de79a3-14f8-438c-95e5-d5439ba3e203/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797097500,
-            "duration": 8,
-            "name": "Nuacht RTÉ",
-            "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
-            "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797097500,
-              "endTime": 1797097980,
-              "duration": 8,
-              "name": "Nuacht RTÉ",
-              "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
-              "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
-              "image": "https://images.metadata.sky.com/pd-image/e1f3d51d-029b-4ab1-946b-9d2e1a8eeb7f/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212174500 +0000",
-                "stop": "20261212175300 +0000",
-                "title": "Nuacht RTÉ",
-                "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
-                "icon": "https://images.metadata.sky.com/pd-image/e1f3d51d-029b-4ab1-946b-9d2e1a8eeb7f/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797097980,
-            "duration": 8,
-            "name": "RTÉ News with Signing",
-            "description": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-            "synopsis": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797097980,
-              "endTime": 1797098460,
-              "duration": 8,
-              "name": "RTÉ News with Signing",
-              "description": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-              "synopsis": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-              "image": "https://images.metadata.sky.com/pd-image/f0806ff6-9d48-4340-b944-748eb547fcc6/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212175300 +0000",
-                "stop": "20261212180100 +0000",
-                "title": "RTÉ News with Signing",
-                "desc": "The latest national and international headlines with Irish Sign Language (ISL). (SL)",
-                "icon": "https://images.metadata.sky.com/pd-image/f0806ff6-9d48-4340-b944-748eb547fcc6/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797098460,
-            "duration": 29,
-            "name": "RTÉ News: Six One",
-            "description": "The latest national and international headlines.",
-            "synopsis": "The latest national and international headlines.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797098460,
-              "endTime": 1797100200,
-              "duration": 29,
-              "name": "RTÉ News: Six One",
-              "description": "The latest national and international headlines.",
-              "synopsis": "The latest national and international headlines.",
-              "image": "https://images.metadata.sky.com/pd-image/5b381c05-0ee7-43f9-8509-2212d0e577c2/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212180100 +0000",
-                "stop": "20261212183000 +0000",
-                "title": "RTÉ News: Six One",
-                "desc": "The latest national and international headlines.",
-                "icon": "https://images.metadata.sky.com/pd-image/5b381c05-0ee7-43f9-8509-2212d0e577c2/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797100200,
-            "duration": 90,
-            "name": "Latest News and Weather",
-            "description": "The latest national and international headlines followed by weather.",
-            "synopsis": "The latest national and international headlines followed by weather.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797100200,
-              "endTime": 1797105600,
-              "duration": 90,
-              "name": "Latest News and Weather",
-              "description": "The latest national and international headlines followed by weather.",
-              "synopsis": "The latest national and international headlines followed by weather.",
-              "image": "https://images.metadata.sky.com/pd-image/23a32995-4dd3-4417-b413-b6ac94509a66/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212183000 +0000",
-                "stop": "20261212200000 +0000",
-                "title": "Latest News and Weather",
-                "desc": "The latest national and international headlines followed by weather.",
-                "icon": "https://images.metadata.sky.com/pd-image/23a32995-4dd3-4417-b413-b6ac94509a66/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797105600,
-            "duration": 30,
-            "name": "Latest News and Weather",
-            "description": "The latest national and international headlines followed by weather.",
-            "synopsis": "The latest national and international headlines followed by weather.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797105600,
-              "endTime": 1797107400,
-              "duration": 30,
-              "name": "Latest News and Weather",
-              "description": "The latest national and international headlines followed by weather.",
-              "synopsis": "The latest national and international headlines followed by weather.",
-              "image": "https://images.metadata.sky.com/pd-image/19e8747d-7996-43e2-b0eb-5da7ae3c5d0d/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212200000 +0000",
-                "stop": "20261212203000 +0000",
-                "title": "Latest News and Weather",
-                "desc": "The latest national and international headlines followed by weather.",
-                "icon": "https://images.metadata.sky.com/pd-image/19e8747d-7996-43e2-b0eb-5da7ae3c5d0d/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797107400,
-            "duration": 35,
-            "name": "Nuacht RTÉ",
-            "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-            "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797107400,
-              "endTime": 1797109500,
-              "duration": 35,
-              "name": "Nuacht RTÉ",
-              "description": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-              "synopsis": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-              "image": "https://images.metadata.sky.com/pd-image/8869e5a8-b16e-4eca-9904-fffc8edb5552/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212203000 +0000",
-                "stop": "20261212210500 +0000",
-                "title": "Nuacht RTÉ",
-                "desc": "Bíonn an bhéim ar scéalta na Gaeilge, na Gaeltachta agus na réigiún, sa bhaile agus i gcéin. Tá cáil ar Nuacht TG4 as an tsúil a choinníonn sí ar phobail ar fud na tíre.",
-                "icon": "https://images.metadata.sky.com/pd-image/8869e5a8-b16e-4eca-9904-fffc8edb5552/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797109500,
-            "duration": 30,
-            "name": "RTÉ News: Nine O'Clock",
-            "description": "The latest national and international headlines.",
-            "synopsis": "The latest national and international headlines.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797109500,
-              "endTime": 1797111300,
-              "duration": 30,
-              "name": "RTÉ News: Nine O'Clock",
-              "description": "The latest national and international headlines.",
-              "synopsis": "The latest national and international headlines.",
-              "image": "https://images.metadata.sky.com/pd-image/fe6bd18c-c2a4-45d8-8e3c-1caab55f5401/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212210500 +0000",
-                "stop": "20261212213500 +0000",
-                "title": "RTÉ News: Nine O'Clock",
-                "desc": "The latest national and international headlines.",
-                "icon": "https://images.metadata.sky.com/pd-image/fe6bd18c-c2a4-45d8-8e3c-1caab55f5401/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
-          {
-            "startTime": 1797111300,
-            "duration": 25,
-            "name": "Latest News and Weather",
-            "description": "The latest national and international headlines followed by weather.",
-            "synopsis": "The latest national and international headlines followed by weather.",
-            "image": "img/programmes/placeholder.svg",
-            "_raw": {
-              "startTime": 1797111300,
-              "endTime": 1797112800,
-              "duration": 25,
-              "name": "Latest News and Weather",
-              "description": "The latest national and international headlines followed by weather.",
-              "synopsis": "The latest national and international headlines followed by weather.",
-              "image": "https://images.metadata.sky.com/pd-image/f2702983-dbfe-434c-9b6f-2023d28bbe95/cover",
-              "_source": {
-                "channel": "RTENews.ie",
-                "start": "20261212213500 +0000",
-                "stop": "20261212220000 +0000",
-                "title": "Latest News and Weather",
-                "desc": "The latest national and international headlines followed by weather.",
-                "icon": "https://images.metadata.sky.com/pd-image/f2702983-dbfe-434c-9b6f-2023d28bbe95/cover",
-                "episode_xmltv_ns": null,
-                "episode_onscreen": null,
-                "categories": []
-              }
-            }
-          },
           {
             "startTime": 1797112800,
             "duration": 60,
@@ -8817,6 +8313,622 @@
                 "title": "EuroNews",
                 "desc": "The latest international news headlines.",
                 "icon": "https://images.metadata.sky.com/pd-image/ca758c01-6eb6-4ce9-8a7c-c2e35cc490d9/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797660000,
+            "duration": 60,
+            "name": "EuroNews",
+            "description": "European and international headlines live via satellite.",
+            "synopsis": "European and international headlines live via satellite.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797660000,
+              "endTime": 1797663600,
+              "duration": 60,
+              "name": "EuroNews",
+              "description": "European and international headlines live via satellite.",
+              "synopsis": "European and international headlines live via satellite.",
+              "image": "https://images.metadata.sky.com/pd-image/11a9d5a3-21f2-4d52-98ee-d4626ee4fd06/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219060000 +0000",
+                "stop": "20261219070000 +0000",
+                "title": "EuroNews",
+                "desc": "European and international headlines live via satellite.",
+                "icon": "https://images.metadata.sky.com/pd-image/11a9d5a3-21f2-4d52-98ee-d4626ee4fd06/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797663600,
+            "duration": 60,
+            "name": "EuroNews",
+            "description": "European and international headlines live via satellite.",
+            "synopsis": "European and international headlines live via satellite.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797663600,
+              "endTime": 1797667200,
+              "duration": 60,
+              "name": "EuroNews",
+              "description": "European and international headlines live via satellite.",
+              "synopsis": "European and international headlines live via satellite.",
+              "image": "https://images.metadata.sky.com/pd-image/aed0a74b-ff49-44a7-ad61-44d2d2d1b28f/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219070000 +0000",
+                "stop": "20261219080000 +0000",
+                "title": "EuroNews",
+                "desc": "European and international headlines live via satellite.",
+                "icon": "https://images.metadata.sky.com/pd-image/aed0a74b-ff49-44a7-ad61-44d2d2d1b28f/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797667200,
+            "duration": 60,
+            "name": "Current Affairs Round Up",
+            "description": "News and Current Affairs highlights from the past week.",
+            "synopsis": "News and Current Affairs highlights from the past week.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797667200,
+              "endTime": 1797670800,
+              "duration": 60,
+              "name": "Current Affairs Round Up",
+              "description": "News and Current Affairs highlights from the past week.",
+              "synopsis": "News and Current Affairs highlights from the past week.",
+              "image": "https://images.metadata.sky.com/pd-image/6be2064a-7263-47f1-b1ff-b8fba6b7cf9b/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219080000 +0000",
+                "stop": "20261219090000 +0000",
+                "title": "Current Affairs Round Up",
+                "desc": "News and Current Affairs highlights from the past week.",
+                "icon": "https://images.metadata.sky.com/pd-image/6be2064a-7263-47f1-b1ff-b8fba6b7cf9b/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797670800,
+            "duration": 60,
+            "name": "Current Affairs Round Up",
+            "description": "News and Current Affairs highlights from the past week.",
+            "synopsis": "News and Current Affairs highlights from the past week.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797670800,
+              "endTime": 1797674400,
+              "duration": 60,
+              "name": "Current Affairs Round Up",
+              "description": "News and Current Affairs highlights from the past week.",
+              "synopsis": "News and Current Affairs highlights from the past week.",
+              "image": "https://images.metadata.sky.com/pd-image/e8b98f24-d979-4a30-8769-4b06ec5f6e99/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219090000 +0000",
+                "stop": "20261219100000 +0000",
+                "title": "Current Affairs Round Up",
+                "desc": "News and Current Affairs highlights from the past week.",
+                "icon": "https://images.metadata.sky.com/pd-image/e8b98f24-d979-4a30-8769-4b06ec5f6e99/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797674400,
+            "duration": 60,
+            "name": "Current Affairs Round Up",
+            "description": "News and Current Affairs highlights from the past week.",
+            "synopsis": "News and Current Affairs highlights from the past week.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797674400,
+              "endTime": 1797678000,
+              "duration": 60,
+              "name": "Current Affairs Round Up",
+              "description": "News and Current Affairs highlights from the past week.",
+              "synopsis": "News and Current Affairs highlights from the past week.",
+              "image": "https://images.metadata.sky.com/pd-image/eb6ef541-dd2d-406a-ba87-626d26ebf00d/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219100000 +0000",
+                "stop": "20261219110000 +0000",
+                "title": "Current Affairs Round Up",
+                "desc": "News and Current Affairs highlights from the past week.",
+                "icon": "https://images.metadata.sky.com/pd-image/eb6ef541-dd2d-406a-ba87-626d26ebf00d/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797678000,
+            "duration": 60,
+            "name": "Current Affairs Round Up",
+            "description": "News and Current Affairs highlights from the past week.",
+            "synopsis": "News and Current Affairs highlights from the past week.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797678000,
+              "endTime": 1797681600,
+              "duration": 60,
+              "name": "Current Affairs Round Up",
+              "description": "News and Current Affairs highlights from the past week.",
+              "synopsis": "News and Current Affairs highlights from the past week.",
+              "image": "https://images.metadata.sky.com/pd-image/40658228-9427-41bc-989f-003fd5b64ad8/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219110000 +0000",
+                "stop": "20261219120000 +0000",
+                "title": "Current Affairs Round Up",
+                "desc": "News and Current Affairs highlights from the past week.",
+                "icon": "https://images.metadata.sky.com/pd-image/40658228-9427-41bc-989f-003fd5b64ad8/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797681600,
+            "duration": 65,
+            "name": "Current Affairs Round Up",
+            "description": "News and Current Affairs highlights from the past week.",
+            "synopsis": "News and Current Affairs highlights from the past week.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797681600,
+              "endTime": 1797685500,
+              "duration": 65,
+              "name": "Current Affairs Round Up",
+              "description": "News and Current Affairs highlights from the past week.",
+              "synopsis": "News and Current Affairs highlights from the past week.",
+              "image": "https://images.metadata.sky.com/pd-image/d894d46a-5bde-4ddc-92dc-144887942b35/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219120000 +0000",
+                "stop": "20261219130500 +0000",
+                "title": "Current Affairs Round Up",
+                "desc": "News and Current Affairs highlights from the past week.",
+                "icon": "https://images.metadata.sky.com/pd-image/d894d46a-5bde-4ddc-92dc-144887942b35/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797685500,
+            "duration": 55,
+            "name": "Saturday with Cormac Ó hEadhra",
+            "description": "Cormac and guests discuss the issues of the week.",
+            "synopsis": "Cormac and guests discuss the issues of the week.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797685500,
+              "endTime": 1797688800,
+              "duration": 55,
+              "name": "Saturday with Cormac Ó hEadhra",
+              "description": "Cormac and guests discuss the issues of the week.",
+              "synopsis": "Cormac and guests discuss the issues of the week.",
+              "image": "https://images.metadata.sky.com/pd-image/51b3825f-a693-4da4-9c12-bc284bfbe4a0/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219130500 +0000",
+                "stop": "20261219140000 +0000",
+                "title": "Saturday with Cormac Ó hEadhra",
+                "desc": "Cormac and guests discuss the issues of the week.",
+                "icon": "https://images.metadata.sky.com/pd-image/51b3825f-a693-4da4-9c12-bc284bfbe4a0/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797688800,
+            "duration": 60,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797688800,
+              "endTime": 1797692400,
+              "duration": 60,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/8bfd571f-2644-43a7-a187-bf65df0408cf/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219140000 +0000",
+                "stop": "20261219150000 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/8bfd571f-2644-43a7-a187-bf65df0408cf/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797692400,
+            "duration": 60,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797692400,
+              "endTime": 1797696000,
+              "duration": 60,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/682431d3-2655-45b7-a40f-6862d88627d3/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219150000 +0000",
+                "stop": "20261219160000 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/682431d3-2655-45b7-a40f-6862d88627d3/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797696000,
+            "duration": 60,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797696000,
+              "endTime": 1797699600,
+              "duration": 60,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/240aa114-2683-4983-9901-0bc6457f2ef3/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219160000 +0000",
+                "stop": "20261219170000 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/240aa114-2683-4983-9901-0bc6457f2ef3/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797699600,
+            "duration": 45,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797699600,
+              "endTime": 1797702300,
+              "duration": 45,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/5bdba559-37eb-47cd-a8bc-fc7f87bdd0eb/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219170000 +0000",
+                "stop": "20261219174500 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/5bdba559-37eb-47cd-a8bc-fc7f87bdd0eb/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797702300,
+            "duration": 16,
+            "name": "Nuacht RTÉ",
+            "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+            "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797702300,
+              "endTime": 1797703260,
+              "duration": 16,
+              "name": "Nuacht RTÉ",
+              "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+              "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+              "image": "https://images.metadata.sky.com/pd-image/faa915d0-9a29-4722-8183-b4c81c28dc75/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219174500 +0000",
+                "stop": "20261219180100 +0000",
+                "title": "Nuacht RTÉ",
+                "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
+                "icon": "https://images.metadata.sky.com/pd-image/faa915d0-9a29-4722-8183-b4c81c28dc75/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797703260,
+            "duration": 29,
+            "name": "RTÉ News: Six One",
+            "description": "National and international news from RTÉ.",
+            "synopsis": "National and international news from RTÉ.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797703260,
+              "endTime": 1797705000,
+              "duration": 29,
+              "name": "RTÉ News: Six One",
+              "description": "National and international news from RTÉ.",
+              "synopsis": "National and international news from RTÉ.",
+              "image": "https://images.metadata.sky.com/pd-image/8fc76f94-0431-4910-bea9-bf5f5ecd3ad2/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219180100 +0000",
+                "stop": "20261219183000 +0000",
+                "title": "RTÉ News: Six One",
+                "desc": "National and international news from RTÉ.",
+                "icon": "https://images.metadata.sky.com/pd-image/8fc76f94-0431-4910-bea9-bf5f5ecd3ad2/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797705000,
+            "duration": 30,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797705000,
+              "endTime": 1797706800,
+              "duration": 30,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/fd50b9a8-b8bc-4218-8c4e-487d618db25f/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219183000 +0000",
+                "stop": "20261219190000 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/fd50b9a8-b8bc-4218-8c4e-487d618db25f/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797706800,
+            "duration": 60,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797706800,
+              "endTime": 1797710400,
+              "duration": 60,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/2dc8b6e5-12f4-4d28-a9e1-4c0283dcf8e8/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219190000 +0000",
+                "stop": "20261219200000 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/2dc8b6e5-12f4-4d28-a9e1-4c0283dcf8e8/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797710400,
+            "duration": 30,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797710400,
+              "endTime": 1797712200,
+              "duration": 30,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/ae2ed25e-bd68-41b5-89f5-bc3507422bab/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219200000 +0000",
+                "stop": "20261219203000 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/ae2ed25e-bd68-41b5-89f5-bc3507422bab/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797712200,
+            "duration": 70,
+            "name": "Nuacht RTÉ",
+            "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+            "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797712200,
+              "endTime": 1797716400,
+              "duration": 70,
+              "name": "Nuacht RTÉ",
+              "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+              "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+              "image": "https://images.metadata.sky.com/pd-image/58f917b2-ce3b-4ff5-b6c2-9a531ae44c43/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219203000 +0000",
+                "stop": "20261219214000 +0000",
+                "title": "Nuacht RTÉ",
+                "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
+                "icon": "https://images.metadata.sky.com/pd-image/58f917b2-ce3b-4ff5-b6c2-9a531ae44c43/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797716400,
+            "duration": 20,
+            "name": "Latest News and Weather",
+            "description": "Latest News and Weather.",
+            "synopsis": "Latest News and Weather.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797716400,
+              "endTime": 1797717600,
+              "duration": 20,
+              "name": "Latest News and Weather",
+              "description": "Latest News and Weather.",
+              "synopsis": "Latest News and Weather.",
+              "image": "https://images.metadata.sky.com/pd-image/ae7920c2-2beb-4354-9bee-6806aa97d7c2/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219214000 +0000",
+                "stop": "20261219220000 +0000",
+                "title": "Latest News and Weather",
+                "desc": "Latest News and Weather.",
+                "icon": "https://images.metadata.sky.com/pd-image/ae7920c2-2beb-4354-9bee-6806aa97d7c2/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797717600,
+            "duration": 60,
+            "name": "Saturday with Cormac Ó hEadhra",
+            "description": "Cormac and guests discuss the issues of the week.",
+            "synopsis": "Cormac and guests discuss the issues of the week.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797717600,
+              "endTime": 1797721200,
+              "duration": 60,
+              "name": "Saturday with Cormac Ó hEadhra",
+              "description": "Cormac and guests discuss the issues of the week.",
+              "synopsis": "Cormac and guests discuss the issues of the week.",
+              "image": "https://images.metadata.sky.com/pd-image/2c671cca-510d-4071-9717-a87e74d06b94/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219220000 +0000",
+                "stop": "20261219230000 +0000",
+                "title": "Saturday with Cormac Ó hEadhra",
+                "desc": "Cormac and guests discuss the issues of the week.",
+                "icon": "https://images.metadata.sky.com/pd-image/2c671cca-510d-4071-9717-a87e74d06b94/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797721200,
+            "duration": 15,
+            "name": "Nuacht RTÉ",
+            "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+            "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797721200,
+              "endTime": 1797722100,
+              "duration": 15,
+              "name": "Nuacht RTÉ",
+              "description": "Príomhscéalta an lae ó Nuacht RTÉ.",
+              "synopsis": "Príomhscéalta an lae ó Nuacht RTÉ.",
+              "image": "https://images.metadata.sky.com/pd-image/885aebb1-15b5-4024-9457-8cacfaa3b524/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219230000 +0000",
+                "stop": "20261219231500 +0000",
+                "title": "Nuacht RTÉ",
+                "desc": "Príomhscéalta an lae ó Nuacht RTÉ.",
+                "icon": "https://images.metadata.sky.com/pd-image/885aebb1-15b5-4024-9457-8cacfaa3b524/cover",
+                "episode_xmltv_ns": null,
+                "episode_onscreen": null,
+                "categories": []
+              }
+            }
+          },
+          {
+            "startTime": 1797722100,
+            "duration": 405,
+            "name": "EuroNews",
+            "description": "The latest International and European news.",
+            "synopsis": "The latest International and European news.",
+            "image": "img/programmes/placeholder.svg",
+            "_raw": {
+              "startTime": 1797722100,
+              "endTime": 1797746400,
+              "duration": 405,
+              "name": "EuroNews",
+              "description": "The latest International and European news.",
+              "synopsis": "The latest International and European news.",
+              "image": "https://images.metadata.sky.com/pd-image/fa7c72fc-e9b0-4b4d-bc88-7ffec93263f5/cover",
+              "_source": {
+                "channel": "RTENews.ie",
+                "start": "20261219231500 +0000",
+                "stop": "20261220060000 +0000",
+                "title": "EuroNews",
+                "desc": "The latest International and European news.",
+                "icon": "https://images.metadata.sky.com/pd-image/fa7c72fc-e9b0-4b4d-bc88-7ffec93263f5/cover",
                 "episode_xmltv_ns": null,
                 "episode_onscreen": null,
                 "categories": []
